@@ -1,5 +1,9 @@
 function deepEquals(a, b) {
- 
+ if(a === b){
+	 return true;
+ }
 }
 
-module.exports=deepEquals;
+let a = prompt()
+let b = prompt()
+alert(deepEquals(a,b));
